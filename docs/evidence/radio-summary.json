@@ -1,0 +1,50 @@
+{
+  "phase": "complete",
+  "status": {
+    "wifi": "RuntimeError: Select an already configured monitor interface; no interface changed",
+    "ble": "hci0 passive HCI RX legacy",
+    "dropped": 0,
+    "ble_features": {
+      "extended_advertising": false,
+      "le_coded_phy": false,
+      "raw_hex": "ff40010c00000000"
+    },
+    "wifi_frames": 935,
+    "ble_reports": 166,
+    "wifi_restore_errors": [
+      {
+        "command": [
+          "iw",
+          "dev",
+          "rridmon",
+          "del"
+        ],
+        "error": "command failed: No such device (-19)\n"
+      },
+      {
+        "command": [
+          "ip",
+          "link",
+          "set",
+          "wlan1",
+          "up"
+        ],
+        "error": "Cannot find device \"wlan1\"\n"
+      },
+      {
+        "command": [
+          "nmcli",
+          "device",
+          "set",
+          "wlan1",
+          "managed",
+          "yes"
+        ],
+        "error": "Error: Device 'wlan1' not found.\n"
+      }
+    ]
+  },
+  "statistics": {},
+  "duration": 61.17612509399987,
+  "cpu_seconds": 1.4210369619999998
+}

@@ -1,0 +1,23 @@
+{
+  "phase": "complete",
+  "requested_seconds": 300.0,
+  "initial_rfkill_soft_blocked": true,
+  "rss_start_mb": 28.9,
+  "elapsed": 300.9785326289998,
+  "status": {
+    "wifi": "waiting for idle USB/monitor interface",
+    "ble": "hci0 passive HCI RX legacy",
+    "dropped": 0,
+    "ble_features": {
+      "extended_advertising": false,
+      "le_coded_phy": false,
+      "raw_hex": "ff40010c00000000"
+    },
+    "ble_reports": 840
+  },
+  "rss_mb": 31.7,
+  "cpu_seconds": 2.4632959000000003,
+  "statistics": {},
+  "rss_end_mb": 31.7,
+  "integrity_check": "ok"
+}

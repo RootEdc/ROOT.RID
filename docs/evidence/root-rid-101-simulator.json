@@ -1,0 +1,10 @@
+{
+  "terminal": "40x10",
+  "start_pause_resume": true,
+  "manual_FXZC": true,
+  "save_json": true,
+  "preview_without_step": true,
+  "help_scroll": true,
+  "decoded_synthetic_history_events": 8,
+  "exit": 0
+}

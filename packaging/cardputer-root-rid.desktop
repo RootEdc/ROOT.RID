@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=ROOT.RID
+Comment=Passive Remote ID research and offline laboratory
+Exec=/usr/bin/sudo -n -- /usr/bin/root-rid
+Terminal=true
+Icon=share/images/cli_100.png

@@ -1,0 +1,10 @@
+{
+  "terminal": "40x10",
+  "synthetic_fixture_signals": 20,
+  "two_readable_cards": true,
+  "selection_and_paging": true,
+  "details_and_scroll": true,
+  "status_and_back": true,
+  "live_radio_started": false,
+  "exit": 0
+}

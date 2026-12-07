@@ -1,0 +1,5 @@
+# Offline core, curses UI, PCAP, database, simulation and tests use stdlib.
+# Linux live BLE: Debian packages python3-dbus-fast and bluez.
+# CPBS session tests: optional Debian package python3-nacl / pip PyNaCl.
+# Alternate BlueZ passive-monitor backend: optional python3-bleak.
+# Development-only README graphics generator: Pillow (not loaded by the app).

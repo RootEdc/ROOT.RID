@@ -1,0 +1,23 @@
+{
+  "duration_seconds": 60.37422503700009,
+  "cpu_seconds": 59.732812009,
+  "offered_events": 34560,
+  "status": {
+    "wifi": "off",
+    "ble": "off",
+    "dropped": 11520
+  },
+  "decoded": {
+    "received": 23040,
+    "decoded": 46080,
+    "Basic ID": 23040,
+    "Location": 23040,
+    "evicted": 22912
+  },
+  "tracks": 128,
+  "dedup_entries": 600,
+  "rss_start_mb": 24.1,
+  "rss_peak_mb": 27.5,
+  "rss_end_mb": 27.5,
+  "events_on_disk": 46080
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "kind": "oui",
+    "value": "903AE6",
+    "manufacturer": "PARROT SA",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "481CB9",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "8C5823",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "0C9AE6",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "249123",
+    "manufacturer": "SZ DJI Ronin Technology Co., Ltd.",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "60601F",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "E47A2C",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "882985",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "00121C",
+    "manufacturer": "PARROT SA",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "9003B7",
+    "manufacturer": "PARROT SA",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "A0143D",
+    "manufacturer": "PARROT SA",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "58B858",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "F84068",
+    "manufacturer": "SZ DJI Ronin Technology Co., Ltd.",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "381D14",
+    "manufacturer": "Skydio Inc.",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "34D262",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "546F71",
+    "manufacturer": "uAvionix Corporation",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "00267E",
+    "manufacturer": "PARROT SA",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "04A85A",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  },
+  {
+    "kind": "oui",
+    "value": "4C43F6",
+    "manufacturer": "SZ DJI TECHNOLOGY CO.,LTD",
+    "model": "",
+    "source": "IEEE Registration Authority MA-L https://standards-oui.ieee.org/oui/oui.csv",
+    "confidence": "low",
+    "updated": "2026-12-07"
+  }
+]

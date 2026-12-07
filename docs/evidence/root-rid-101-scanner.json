@@ -1,0 +1,15 @@
+{
+  "status": {
+    "wifi": "ADB mode: USB-SW right for Wi-Fi",
+    "ble": "hci0 passive HCI RX legacy",
+    "dropped": 0,
+    "ble_features": {
+      "extended_advertising": false,
+      "le_coded_phy": false,
+      "raw_hex": "ff40010c00000000"
+    },
+    "ble_reports": 66
+  },
+  "statistics": {},
+  "active_tracks": []
+}

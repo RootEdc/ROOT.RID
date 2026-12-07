@@ -1,0 +1,13 @@
+{
+  "wifi_interface": null,
+  "ble_adapter": "hci0",
+  "queue_size": 256,
+  "max_tracks": 512,
+  "inactive_seconds": 60,
+  "retention_days": 30,
+  "dedup_seconds": 2,
+  "log_level": "WARNING",
+  "refresh_seconds": 0.25,
+  "auto_usb_monitor": true,
+  "wifi_channel": 6
+}

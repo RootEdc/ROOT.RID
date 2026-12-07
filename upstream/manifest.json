@@ -1,0 +1,44 @@
+[
+  {
+    "name": "RemoteIDReceiver",
+    "url": "https://github.com/cyber-defence-campus/RemoteIDReceiver.git",
+    "commit": "8389e23ead5080a886883a3faae0d36fc20b7d5f",
+    "date": "2026-10-04T21:36:37+02:00"
+  },
+  {
+    "name": "drone-rid",
+    "url": "https://github.com/i-infra/drone-rid.git",
+    "commit": "4cf8aa50a84ddd3b065512fb066e3eaf2141180b",
+    "date": "2026-10-12T16:27:39-04:00"
+  },
+  {
+    "name": "droneRemoteIDSpoofer",
+    "url": "https://github.com/cyber-defence-campus/droneRemoteIDSpoofer.git",
+    "commit": "61fa6348e3a276cde313060e51ae57fad85b3405",
+    "date": "2026-11-15T21:42:31+01:00"
+  },
+  {
+    "name": "droneid-go",
+    "url": "https://github.com/alphafox02/droneid-go.git",
+    "commit": "4804168e7e06c793ebd8aeffa9eeda03ac8a9e5a",
+    "date": "2026-11-21T23:14:20-05:00"
+  },
+  {
+    "name": "dump3411",
+    "url": "https://github.com/ifnull/dump3411.git",
+    "commit": "c558b33de5da4566256b12c57122e2f2fa69d1c5",
+    "date": "2026-10-12T22:32:17-05:00"
+  },
+  {
+    "name": "faa-rid-lookup",
+    "url": "https://github.com/jlrjr/faa-rid-lookup.git",
+    "commit": "5d641f30b75550872ffa2162dcb09ab5a6d2469d",
+    "date": "2026-09-04T08:30:57-04:00"
+  },
+  {
+    "name": "opendroneid-core-c",
+    "url": "https://github.com/opendroneid/opendroneid-core-c.git",
+    "commit": "9af94af4f55e90636ddf6499ee20db629622e6f3",
+    "date": "2026-11-28T16:41:45+02:00"
+  }
+]

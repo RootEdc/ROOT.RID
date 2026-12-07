@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=ROOT.RID
+Comment=Passive Remote ID research and offline laboratory
+Exec=/usr/bin/root-rid
+Terminal=true
+Categories=Utility;
+Icon=utilities-terminal
